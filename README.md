@@ -6,5 +6,5 @@ Customer churn prediction with *logistic regression* implemented in *scikit-lear
 
 ---
 
-Dataset: Telco Customer Churn dataset
+**DATASET**:  Telco Customer Churn dataset
 
